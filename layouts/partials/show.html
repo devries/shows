@@ -1,1 +1,1 @@
-<li><em>{{ .name }}</em>, Season {{ .season }} &mdash; {{ .service }}: {{ if .displayDate }} {{ .displayDate }}{{ else }}{{ dateFormat "January 2, 2006" .date }}{{ end }}
+<li><em>{{ .name }}</em>{{ if .season }}, Season {{ .season }}{{ end }} &mdash; {{ .service }}: {{ if .displayDate }} {{ .displayDate }}{{ else }}{{ dateFormat "January 2, 2006" .date }}{{ end }}
